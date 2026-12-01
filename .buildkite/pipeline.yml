@@ -23,7 +23,3 @@ steps:
             - with:
                 julia: "nightly"
               soft_fail: true
-
-
-env:
-  SECRET_CODECOV_TOKEN: "qwWii2T/AXvJxv5ld1n509R/xm+Gc31xl95sutp/cUikuRU6iUMhE1IpXrfypOsO9SrQcrnV9Qenmes8Y0L9UF5+vK3arDvb1sAlxZVT8K0dXVfF07fcQsfTX2KuS88p2TI7ftWn5wuVYUoiHgyD99yUg/5oTrqrD515Sc8mfD35+kYxpCx5kASjiCkiWR/NJleuIXJ7E1ArKnUFbojy5zTjLCyJnt4/FwtcrKi+ZhMfjp9cp0cYcMw0wXlqNhn7U+8BojygEZadkl0iKr9IdORXujsbgXhEXUR3IOtZ8Ob6VV8xPIfU3nqzGSd1VBEYwUiughqEh9O8rMYAoTl8Gg==;U2FsdGVkX1/V3qrIzx2UdBvYWPheH0FbrYrmozFzsajcVC6510FsyxBcY/qSKu4VNonILpKljIzWQxsks6P6Uw=="
